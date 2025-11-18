@@ -1,0 +1,82 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif; 
+    background-color: #fce4ec; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card-container {
+    perspective: 1000px; 
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header h1 {
+    color: #ff6b81; 
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.content p {
+    color: #333333;
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.recipient {
+    font-weight: bold;
+    color: #e84393; 
+}
+
+.signature, .sender {
+    font-style: italic;
+    color: #666666;
+    margin-top: 20px;
+}
+
+.footer {
+    margin-top: 30px;
+}
+
+.footer p {
+    font-size: 2em;
+    margin: 0;
+}
+
+
+.card::before, .card::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 165, 0, 0.3); 
+    opacity: 0.5;
+}
+
+.card::before {
+    width: 80px;
+    height: 80px;
+    top: -20px;
+    left: -20px;
+}
+
+.card::after {
+    width: 60px;
+    height: 60px;
+    bottom: -15px;
+    right: -15px;
+    background: rgba(100, 149, 237, 0.3); 
+}
